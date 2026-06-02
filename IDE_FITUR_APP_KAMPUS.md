@@ -30,7 +30,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Peta Digital Kampus
+* **Deskripsi Singkat:** Fitur ini memungkinkan civitas akademia maupun masyarakat umum untuk mengetahui lokasi seluruh tempat yang ada di kampus.
+* **Target Pengguna Utama:** Civitas Akademia dan Masyarakat Umum
+* **Value Proposition:** Mempermudah siapapun untuk menjelajahi kampus dengan mudah
+* **Diajukan oleh:** Hilmi Musyaffa - 516589
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
